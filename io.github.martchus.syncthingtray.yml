@@ -59,8 +59,8 @@ modules:
     sources:
       # Use git will raise `inconsistent vendoring` error, so use archive here.
       - type: archive
-        url: https://github.com/syncthing/syncthing/releases/download/v2.1.6/syncthing-source-v2.1.6.tar.gz
-        sha256: 4927b6b0f3a5c395486bad6accf128aa7c30bfd41b43ad0e423c4f85dd6677f2
+        url: https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-source-v2.2.0.tar.gz
+        sha256: 52c5d17cb293e491485f284f4148cb9d0379c68c087179d350ee7bbb993b5540
         x-checker-data:
           type: anitya
           project-id: 11814
@@ -86,8 +86,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Martchus/cpp-utilities.git
-        tag: v5.37.0
-        commit: e914976d3b12fd4f1fa4235d45e5078b31c6f176
+        tag: v5.38.0
+        commit: 71d45dee94cb3a96b3ebbeb32d0edfdf0804b8a2
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -101,8 +101,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Martchus/qtutilities.git
-        tag: v6.22.3
-        commit: cd83669d198e2764bb21dc140c973ab883e9ee8e
+        tag: v6.24.0
+        commit: 383e885e2f4691355ea479609a437190ac80d53d
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -143,8 +143,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Martchus/qtforkawesome.git
-        tag: v0.3.4
-        commit: 8fc8c7cca4a006bf83722660aed76e3552a95752
+        tag: v0.3.5
+        commit: a86baa0511ce98569fc84110de829906827a943f
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -166,8 +166,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Martchus/syncthingtray.git
-        tag: v2.1.8
-        commit: 9c06589d41ffa574dbf3449776f5b17970f26aea
+        tag: v2.1.10
+        commit: dcb0ed989b6251e55ebaa3110cb4016b2ec362b7
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
